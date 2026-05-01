@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Sarah Medical Clinic - Book Your Appointment</title>
+    <meta name="description" content="Professional medical clinic offering comprehensive healthcare services. Book your appointment online today.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <rect width="40" height="40" rx="8" fill="#0066cc"/>
+                    <path d="M20 10v20M10 20h20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span>Dr. Sarah Medical Clinic</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#booking">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Your Health is Our Priority</h1>
+                <p>Professional medical care with compassion and expertise. Book your appointment online in seconds.</p>
+                <a href="#booking" class="cta-button">Book Appointment Now</a>
+            </div>
+            <div class="hero-image">
+                <div class="doctor-placeholder">
+                    <svg width="300" height="300" viewBox="0 0 300 300">
+                        <circle cx="150" cy="150" r="140" fill="#e3f2fd"/>
+                        <circle cx="150" cy="120" r="50" fill="#0066cc"/>
+                        <path d="M80 250c0-40 30-70 70-70s70 30 70 70" fill="#0066cc"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">🩺</div>
+                    <h3>General Consultation</h3>
+                    <p>Comprehensive health check-ups and medical consultations</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💉</div>
+                    <h3>Vaccinations</h3>
+                    <p>Complete immunization services for all ages</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔬</div>
+                    <h3>Lab Tests</h3>
+                    <p>Advanced diagnostic and laboratory services</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Preventive Care</h3>
+                    <p>Regular health screenings and wellness programs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Dr. Sarah</h2>
+                <p>With over 15 years of experience in family medicine, Dr. Sarah provides personalized, compassionate care to patients of all ages.</p>
+                <ul class="qualifications">
+                    <li>✓ Board Certified Family Physician</li>
+                    <li>✓ 15+ Years Experience</li>
+                    <li>✓ 5000+ Patients Treated</li>
+                    <li>✓ Advanced Medical Training</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2>Book Your Appointment</h2>
+            <p class="booking-subtitle">Fill out the form below and we'll confirm your appointment within 24 hours</p>
+            
+            <form name="clinic-booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="booking-form">
+                <input type="hidden" name="form-name" value="clinic-booking">
+                <p style="display: none;">
+                    <label>Don't fill this out: <input name="bot-field"></label>
+                </p>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="time">Preferred Time *</label>
+                        <select id="time" name="time" required>
+                            <option value="">Select Time</option>
+                            <option value="09:00">09:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="14:00">02:00 PM</option>
+                            <option value="15:00">03:00 PM</option>
+                            <option value="16:00">04:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Needed *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select Service</option>
+                            <option value="general">General Consultation</option>
+                            <option value="vaccination">Vaccination</option>
+                            <option value="lab">Lab Test</option>
+                            <option value="preventive">Preventive Care</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="message">Additional Notes</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your symptoms or concerns..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Book Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-item">
+                    <h3>📍 Location</h3>
+                    <p>123 Medical Plaza<br>Healthcare District, HC 12345</p>
+                </div>
+                <div class="info-item">
+                    <h3>📞 Phone</h3>
+                    <p>(555) 123-4567<br>Emergency: (555) 911-0000</p>
+                </div>
+                <div class="info-item">
+                    <h3>🕐 Hours</h3>
+                    <p>Mon-Fri: 9:00 AM - 5:00 PM<br>Sat: 9:00 AM - 1:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Dr. Sarah Medical Clinic. All rights reserved.</p>
+            <p>Professional Healthcare Services</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
